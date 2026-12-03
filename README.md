@@ -39,8 +39,12 @@
 
 ## Quick Start
 
+**Prerequisites:** Node.js `>= 20` (`npm`), plus Xcode Command Line Tools (`xcode-select --install`) on macOS if building the standalone `.app`.
+
 ```bash
-# Install dependencies
+# Clone & install dependencies
+git clone https://github.com/yourbartender/Loopstroke-Express.git
+cd Loopstroke-Express
 npm install
 
 # Start local development server (Browser / PC / Tablet)
